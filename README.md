@@ -1,3 +1,44 @@
+# NeuroEase
+
+A mobile application designed to enhance cognitive wellness through exercises, meditation, and task management.
+
+## Features
+
+- **Cognitive Exercises**: Brain training activities to improve memory and focus
+- **Meditation Timer**: Customizable meditation sessions with timer
+- **Task Management**: Organize and track daily activities
+- **User Profile**: Personal progress tracking and settings
+
+## Tech Stack
+
+- React Native with Expo
+- React Navigation
+- React Native Paper
+- Firebase Authentication
+- TypeScript
+
+## Getting Started
+
+1. Clone the repository:
+```bash
+git clone https://github.com/Ady-6720/NeuroEase.git
+```
+
+2. Install dependencies:
+```bash
+cd NeuroEase
+npm install
+```
+
+3. Start the development server:
+```bash
+npx expo start
+```
+
+## Contributing
+
+Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
+
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
